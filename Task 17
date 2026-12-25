@@ -1,0 +1,28 @@
+Machine learning (ML) lets computers find patterns in data and use them to make predictions. This article covers two videos: A Gentle Introduction to Machine Learning by StatQuest and How is data prepared for machine learning? by AltexSoft.
+
+Video 1: What Machine Learning Does
+
+Josh Starmer explains that ML is mainly about predictions and classifications. A silly-songs example introduces the decision tree, which sorts cases by asking simple questions. Another example uses how much yam a person eats to predict their running speed, by fitting a line to the data.
+
+The data used to build a model is called training data. A complex curve may match it almost perfectly, yet predict new cases badly. This is overfitting. We therefore judge models on separate testing data. The balance between fitting too simply and too closely is the bias-variance tradeoff. The best method is the one that predicts well, not the one that sounds most advanced.
+
+Video 2: Why Data Preparation Matters
+
+Amazon's experimental recruiting tool shows what can go wrong. It learned mostly from men's resumes, so it became biased against women. The algorithm copied the pattern in its data.
+
+Good preparation usually involves:
+
+Collection: gathering enough relevant, representative data
+Labeling: marking the correct answers for the model to learn
+Cleaning: fixing errors, duplicates and missing values
+Transformation: making formats and scales consistent
+Feature engineering: creating more useful inputs from existing data
+My Understanding
+
+The two videos describe two halves of one process. The first shows how to judge a model, and the second shows what must happen before a model can be trusted. Even a good algorithm will fail if its data is incomplete or biased.
+
+For example, a model that predicts exam marks from study hours would need accurate records from many kinds of students. It should then be tested on students it has never seen.
+
+Conclusion
+
+Machine learning is not just about choosing a powerful algorithm. It depends on well-prepared data, honest testing and awareness of bias. For beginners, learning to question the data is as important as learning to code.
