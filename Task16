@@ -1,0 +1,27 @@
+# Task 15: SadServers - The Command Line Murders
+
+## Objective
+Find the murderer by searching text files with Linux commands, and save the name in /home/admin/mysolution.
+
+## Steps
+1. Searched `crimescene` for "CLUE". The killer was a male at least 6' tall, with Rotary Club, Delta SkyMiles, library and Museum of Bash History cards. The witness was named Annabel.
+2. Found two women named Annabel in `people`, then used their street lines to get their interview numbers.
+3. Annabel Church's interview described a blue Honda with a plate starting "L337" and ending "9".
+4. Found six matching owners in `vehicles`. Two were under 6' and two were female.
+5. Used the membership files to choose between the last two suspects.
+6. Saved the name and checked it with `md5sum`.
+
+## Commands Used
+- `cd`: change folder
+- `cat`: show a file
+- `grep`: search for text
+- `sed -n`: print a specific line
+- `echo` and `>`: write text to a file
+- `md5sum`: check the answer
+
+## Result
+Murderer: Joe Germuska
+Hash: 9bba101c7369f49ca890ea96aa242dd5
+
+## What I Learned
+(Write 2-3 sentences in your own words.)
