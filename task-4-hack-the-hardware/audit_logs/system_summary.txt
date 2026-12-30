@@ -1,0 +1,4 @@
+Physical cores: 1
+Architecture:                            x86_64
+Model name:                              AMD EPYC 7763 64-Core Processor
+Kernel: 6.8.0-1073-azure

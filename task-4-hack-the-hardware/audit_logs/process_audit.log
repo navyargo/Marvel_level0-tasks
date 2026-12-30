@@ -1,0 +1,15 @@
+    PID USER     %MEM   RSS COMMAND
+   1723 codespa+  3.8 311656 MainThread
+   1788 codespa+  1.9 162484 MainThread
+   1680 codespa+  1.7 139708 MainThread
+   2490 codespa+  1.6 138108 copilot-runtime
+   2059 codespa+  0.9 78804 MainThread
+   1767 codespa+  0.7 58760 MainThread
+   2137 codespa+  0.1  9440 bash
+   5784 codespa+  0.0  4368 ps
+   5781 codespa+  0.0  2056 sleep
+   2727 codespa+  0.0  1984 sh
+   1670 codespa+  0.0  1928 sh
+   1464 codespa+  0.0  1872 sh
+      7 codespa+  0.0  1684 sh
+      1 codespa+  0.0   808 docker-init
